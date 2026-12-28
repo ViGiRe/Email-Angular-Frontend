@@ -1,0 +1,87 @@
+
+/* Main form container */
+form {
+  max-width: 550px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #000000;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Form content */
+form div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Labels */
+label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+/* Text inputs */
+input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #555555;
+  border-radius: 6px;
+  font-size: 14px;
+  box-sizing: border-box;
+  outline: none;
+  background-color: #222222;
+  color: white;
+  transition: 0.3s;
+}
+
+input[type="text"]::placeholder {
+  color: #bbbbbb;
+}
+
+/* Input focus effect */
+input[type="text"]:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+/* File input */
+input[type="file"] {
+  padding: 10px;
+  border: 1px dashed #777777;
+  border-radius: 6px;
+  background-color: #222222;
+  color: white;
+  cursor: pointer;
+}
+
+/* Send button */
+button[type="submit"] {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Button hover effect */
+button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  form {
+    margin: 20px;
+    padding: 20px;
+  }
+}
